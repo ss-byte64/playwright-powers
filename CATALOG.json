@@ -8,8 +8,8 @@
       "email": "samuthukumar07@gmail.com",
       "github": "https://github.com/ss-byte64"
     },
-    "homepage": "https://github.com/ss-byte64/playwright-powers",
-    "contribution guidelines": "https://github.com/ss-byte64/playwright-powers/blob/main/CONTRIBUTING.md"
+    "homepage": "https://github.com/ss-byte64/playwright-powers-plugins",
+    "contribution guidelines": "https://github.com/ss-byte64/playwright-powers-plugins/blob/main/CONTRIBUTING.md"
   },
   "plugins": [
     {

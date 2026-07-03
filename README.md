@@ -20,7 +20,7 @@ Boost your Playwright productivity with essential testing skills:
 
 ### Install the Marketplace
 ```bash
-cd playwright-powers
+cd playwright-powers-plugins
 claude --plugin-dir .
 ```
 
@@ -77,9 +77,9 @@ Add your plugin to `CATALOG.json` following the existing format.
 ## 📊 Marketplace Structure
 
 ```
-playwright-powers/
+playwright-powers-plugins/
 ├── .claude-plugin/
-│   └── plugin.json              # Marketplace manifest
+│   └── marketplace.json         # Marketplace catalog
 ├── plugins/                      # Community plugins
 │   ├── testrocket-plugin/
 │   │   ├── .claude-plugin/
