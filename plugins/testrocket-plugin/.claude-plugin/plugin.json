@@ -1,0 +1,12 @@
+{
+  "name": "testrocket",
+  "description": "Boost your Playwright productivity with essential testing skills - run tests, generate code, install browsers, and debug traces at rocket speed",
+  "version": "1.0.0",
+  "author": {
+    "name": "ss-byte64",
+    "email": "samuthukumar07@gmail.com"
+  },
+  "homepage": "https://github.com/ss-byte64/claude-playwright-plugin",
+  "repository": "https://github.com/ss-byte64/claude-playwright-plugin.git",
+  "license": "MIT"
+}

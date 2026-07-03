@@ -1,0 +1,37 @@
+{
+  "marketplace": {
+    "name": "Playwright Powers",
+    "description": "The ultimate marketplace for Playwright skills - boost your testing productivity with community-contributed automation tools",
+    "version": "1.0.0",
+    "maintainer": {
+      "name": "ss-byte64",
+      "email": "samuthukumar07@gmail.com",
+      "github": "https://github.com/ss-byte64"
+    },
+    "homepage": "https://github.com/ss-byte64/playwright-powers",
+    "contribution guidelines": "https://github.com/ss-byte64/playwright-powers/blob/main/CONTRIBUTING.md"
+  },
+  "plugins": [
+    {
+      "name": "testrocket",
+      "description": "Boost your Playwright productivity with essential testing skills - run tests, generate code, install browsers, and debug traces at rocket speed",
+      "version": "1.0.0",
+      "author": {
+        "name": "ss-byte64",
+        "email": "samuthukumar07@gmail.com"
+      },
+      "homepage": "https://github.com/ss-byte64/claude-playwright-plugin",
+      "repository": "https://github.com/ss-byte64/claude-playwright-plugin.git",
+      "license": "MIT",
+      "skills": [
+        "test",
+        "codegen",
+        "install",
+        "show-report",
+        "show-trace"
+      ],
+      "tags": ["testing", "playwright", "automation", "productivity", "e2e"],
+      "category": "Developer Productivity"
+    }
+  ]
+}

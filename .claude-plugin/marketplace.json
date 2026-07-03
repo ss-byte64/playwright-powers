@@ -1,0 +1,14 @@
+{
+  "name": "playwright-powers",
+  "owner": {
+    "name": "ss-byte64",
+    "email": "samuthukumar07@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "testrocket-plugin",
+      "source": "./plugins/testrocket-plugin",
+      "description": "Boost your Playwright productivity with essential testing skills - run tests, generate code, install browsers, and debug traces at rocket speed"
+    }
+  ]
+}
